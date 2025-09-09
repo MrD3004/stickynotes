@@ -6,17 +6,19 @@ __pycache__/
 
 # Django
 db.sqlite3
+*.sqlite3-journal
 *.log
 media/
 staticfiles/
 local_settings.py
+*/migrations/__pycache__/
 
 # Virtual environment
 venv/
 mynotesenv/
 .env
-SECRET_KEY=Stickykey.env
 .env.*
+Stickykey.env
 
 # Docker
 *.pid
@@ -46,4 +48,5 @@ nosetests.xml
 coverage.xml
 *.mo
 *.pot
+
 
