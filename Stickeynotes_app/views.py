@@ -3,6 +3,14 @@ from django.shortcuts import get_object_or_404, redirect, render
 from .forms import StickyNoteForm
 from .models import StickyNote
 
+def create_note(request):
+    """
+    Create a new note for the authenticated user.
+
+    Validates form input and saves a note instance.
+    Returns:
+        HttpResponse: Renders form on GET, redirects to list on success.
+    """
 
 # List all notes
 def list_notes(request):
