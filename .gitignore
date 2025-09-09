@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# Django
+db.sqlite3
+*.log
+media/
+staticfiles/
+local_settings.py
+
+# Virtual environment
+venv/
+mynotesenv/
+.env
+SECRET_KEY=Stickykey.env
+.env.*
+
+# Docker
+*.pid
+*.seed
+*.bak
+*.swp
+.dockerignore
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sphinx build output
+docs/_build/
+
+# Coverage / testing
+htmlcov/
+.coverage
+*.cover
+*.py,cover
+.cache
+nosetests.xml
+coverage.xml
+*.mo
+*.pot
+
