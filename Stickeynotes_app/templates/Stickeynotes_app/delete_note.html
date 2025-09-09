@@ -1,0 +1,12 @@
+<!-- templates/stickeynotes_app/delete_note.html -->
+{% extends 'stickeynotes_app/base.html' %}
+
+{% block content %}
+<h2>Delete Sticky Note</h2>
+<p>Are you sure you want to delete "<strong>{{ note.title }}</strong>"?</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Yes, Delete</button>
+    <a href="{% url 'list_notes' %}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}

@@ -1,0 +1,15 @@
+research_answers
+1. How HTTP Applications Preserve State Across Requests
+HTTP is a protocol, meaning each request is independent, does not retain information about prior interactions. 
+To preserve state—especially for the user authentication, web applications does session management. 
+When you log in, the server makes a session ID and stores it in a cookie or as part of the header. 
+This ID is then used to associate the user with authenticated state across multiple requests. 
+The session can store user preferences, access rights, or login details. 
+Secure session management uses HTTPS, regenerates session IDs after login, and sets cookie attributes like HttpOnly, Secure, and SameSite to prevent hijacking and fixation.
+
+2. Django Migrations with MariaDB
+To use MariaDB with Django, you install the necessary packages (mariadb-server, libmariadbclient-dev, etc.) and design the database. 
+After making a database and user in MariaDB, you update Django’s settings.py. This will make it able to use the django.db.backends.mysql engine and provide the database credentials. 
+Django’s migration system then works seamlessly with MariaDB: you run python manage.py makemigrations to generate migration files.
+Based on model changes you use python manage.py migrate to apply those changes to the MariaDB schema. 
+This will allow Django to steer database schema versioning and updates just like it does with SQLite or PostgreSQL3.

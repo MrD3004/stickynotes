@@ -1,0 +1,19 @@
+/* static/stickeynotes_app/styles.css */
+.note-card {
+    background-color: #373baf;
+    border: 1px solid #117628;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.note-card h5 {
+    font-weight: bold;
+    color: #ac1414;
+}
+
+.note-card p {
+    color: #bb2cc0cf;
+}

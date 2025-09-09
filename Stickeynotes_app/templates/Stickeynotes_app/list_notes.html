@@ -1,0 +1,19 @@
+<!-- templates/stickeynotes_app/list_notes.html -->
+{% extends 'stickeynotes_app/base.html' %}
+
+{% block content %}
+<a href="{% url 'create_note' %}" class="btn btn-primary mb-3">Create New Note</a>
+
+{% for note in notes %}
+    <div class="card mb-3">
+        <div class="card-body">
+            <h5 class="card-title">{{ note.title }}</h5>
+            <p class="card-text">{{ note.content }}</p>
+            <a href="{% url 'update_note' note.id %}" class="btn btn-sm btn-warning">Edit</a>
+            <a href="{% url 'delete_note' note.id %}" class="btn btn-sm btn-danger">Delete</a>
+        </div>
+    </div>
+{% empty %}
+    <p>No sticky notes yet. Start by creating one!</p>
+{% endfor %}
+{% endblock %}
